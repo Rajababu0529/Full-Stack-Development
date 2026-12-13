@@ -9,7 +9,7 @@ $courses = [
     [
         "title" => "Bachelor of Computer Application",
         "description" => "Learn programming, web development, database management and computer skills.",
-        "image" => "images/computer.jpg",
+        "image" => "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYCydUewyvjlffz1_A6GEOe1Q9jfsmkIjl1DugtNgxOA&s=10",
         "alt" => "Computer programming",
         "category" => [
             "Level" => "Beginner",
@@ -21,7 +21,7 @@ $courses = [
     [
         "title" => "Bachelor of Business Studies",
         "description" => "Develop knowledge about business, accounting, finance and management.",
-        "image" => "images/study.jpg.webp",
+        "image" => "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR32Oe6ThB-bmFyoq-knRIQqA2mqk6HyQHGwUzQwd07iQ&s=10",
         "alt" => "Students studying management",
         "category" => [
             "Level" => "Beginner",
@@ -33,7 +33,7 @@ $courses = [
     [
         "title" => "Information Technology",
         "description" => "Explore modern technology, networking, computer systems and software.",
-        "image" => "images/library.jpg.avif",
+        "image" => "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_przkrGJmAEaTCyPcdLzMoJ_tT7aCCgmlr69lQeOXNA&s=10",
         "alt" => "Books in a college library",
         "category" => [
             "Level" => "Intermediate",
@@ -102,8 +102,11 @@ $totalWeeks = getTotalWeeks($courses);
                     </p>
 
                     <figure>
-                        <img src="images/college.jpg"
-                             alt="Raja's College building">
+                        <img
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4i6C17J0CCxUEmgXccdFUGOT49fwc_CsVyc9T9rAf-Q&s=10"
+                            alt="College building"
+                        >
+
                         <figcaption>
                             Raja's College - A place for learning and growth.
                         </figcaption>
@@ -118,18 +121,24 @@ $totalWeeks = getTotalWeeks($courses);
                         <?php foreach ($courses as $course): ?>
 
                             <article class="course-card">
+
                                 <img
                                     src="<?= htmlspecialchars($course["image"]) ?>"
                                     alt="<?= htmlspecialchars($course["alt"]) ?>"
                                 >
 
-                                <h3><?= htmlspecialchars($course["title"]) ?></h3>
+                                <h3>
+                                    <?= htmlspecialchars($course["title"]) ?>
+                                </h3>
 
-                                <p><?= htmlspecialchars($course["description"]) ?></p>
+                                <p>
+                                    <?= htmlspecialchars($course["description"]) ?>
+                                </p>
 
                                 <span>
                                     <?= htmlspecialchars($course["category"]["Level"]) ?>
                                 </span>
+
                             </article>
 
                         <?php endforeach; ?>
@@ -145,18 +154,24 @@ $totalWeeks = getTotalWeeks($courses);
                         <?php foreach ($beginnerCourses as $course): ?>
 
                             <article class="course-card">
+
                                 <img
                                     src="<?= htmlspecialchars($course["image"]) ?>"
                                     alt="<?= htmlspecialchars($course["alt"]) ?>"
                                 >
 
-                                <h3><?= htmlspecialchars($course["title"]) ?></h3>
+                                <h3>
+                                    <?= htmlspecialchars($course["title"]) ?>
+                                </h3>
 
-                                <p><?= htmlspecialchars($course["description"]) ?></p>
+                                <p>
+                                    <?= htmlspecialchars($course["description"]) ?>
+                                </p>
 
                                 <span>
                                     <?= htmlspecialchars($course["category"]["Level"]) ?>
                                 </span>
+
                             </article>
 
                         <?php endforeach; ?>
@@ -168,15 +183,24 @@ $totalWeeks = getTotalWeeks($courses);
                     <h2>Course at a Glance</h2>
 
                     <ul>
+
                         <?php foreach ($courseSummaries as $summary): ?>
-                            <li><?= htmlspecialchars($summary) ?></li>
+
+                            <li>
+                                <?= htmlspecialchars($summary) ?>
+                            </li>
+
                         <?php endforeach; ?>
+
                     </ul>
                 </section>
 
                 <section class="total-weeks">
                     <h2>Total Study Time</h2>
-                    <p>Total study time: <?= $totalWeeks ?> weeks</p>
+
+                    <p>
+                        Total study time: <?= $totalWeeks ?> weeks
+                    </p>
                 </section>
 
                 <section id="Resources">
@@ -190,6 +214,7 @@ $totalWeeks = getTotalWeeks($courses);
                     <article>
                         <h3>HTML Study Materials</h3>
                         <p>Learn the basics of HTML and webpage structure.</p>
+
                         <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
                             Read HTML Tutorials
                         </a>
@@ -198,6 +223,7 @@ $totalWeeks = getTotalWeeks($courses);
                     <article>
                         <h3>CSS Study Materials</h3>
                         <p>Learn how to design and style websites.</p>
+
                         <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
                             Read CSS Tutorials
                         </a>
@@ -206,6 +232,7 @@ $totalWeeks = getTotalWeeks($courses);
                     <article>
                         <h3>Programming Resources</h3>
                         <p>Explore programming concepts and Python tutorials.</p>
+
                         <a href="https://www.python.org/about/gettingstarted/">
                             Learn Python
                         </a>
@@ -225,6 +252,7 @@ $totalWeeks = getTotalWeeks($courses);
                             <source
                                 src="https://gpm.nasa.gov/education/sites/default/files/videos/A_Tour_of_the_Water_Cycle.mp4"
                                 type="video/mp4">
+
                             Your browser does not support video.
                         </video>
                     </div>
@@ -242,6 +270,7 @@ $totalWeeks = getTotalWeeks($courses);
                         <source
                             src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
                             type="audio/mpeg">
+
                         Your browser does not support audio.
                     </audio>
                 </section>
@@ -327,6 +356,7 @@ $totalWeeks = getTotalWeeks($courses);
 
             <div>
                 <h3>Quick Links</h3>
+
                 <ul>
                     <li><a href="#Home">Home</a></li>
                     <li><a href="#About">About Us</a></li>
